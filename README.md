@@ -1,10 +1,9 @@
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/veklom-mark-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/veklom-mark-light.svg">
-    <img alt="VEKLOM Master Mark" src="./assets/veklom-mark-light.svg" width="84" height="84">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/veklom-master-lockup-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/veklom-master-lockup-light.svg">
+    <img alt="VEKLOM — Intelligence. Engineered. Verified." src="./assets/veklom-master-lockup-light.svg" width="260">
   </picture>
-  <h1>VEKLOM</h1>
   <p><strong>Veklom Inc.</strong> &middot; Canadian Federally Incorporated CBCA Corporation (<code>#1846466-9</code>)</p>
   <p>
     <a href="https://veklom.com">veklom.com</a> &middot;

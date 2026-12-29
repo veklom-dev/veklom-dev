@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 268" width="420" height="268" role="img" aria-label="VEKLOM Master Lockup (Light Enterprise)">
+  <title>VEKLOM Master Lockup (Light Enterprise)</title>
+  <g transform="translate(138, 12) scale(2.25)">
+  <polygon points="32.00,4.50 55.82,18.25 55.82,45.75 32.00,59.50 8.18,45.75 8.18,18.25" fill="none" stroke="#0B4F6C" stroke-width="4.2" stroke-linejoin="miter"/>
+  <path d="M 14.00,25.00 L 14.00,21.60 L 32.00,11.20 L 50.00,21.60 L 50.00,25.00" fill="none" stroke="#06B6D4" stroke-width="2.1" stroke-linecap="butt" stroke-linejoin="miter"/>
+  <path d="M 14.00,29.00 L 14.00,42.40 L 23.40,47.82" fill="none" stroke="#06B6D4" stroke-width="2.1" stroke-linecap="butt" stroke-linejoin="miter"/>
+  <path d="M 50.00,29.00 L 50.00,42.40 L 40.60,47.82" fill="none" stroke="#06B6D4" stroke-width="2.1" stroke-linecap="butt" stroke-linejoin="miter"/>
+  <path d="M 18.60,23.79 L 25.30,23.79 L 32.00,35.40 L 38.70,23.79 L 45.40,23.79 L 32.00,47.00 Z" fill="#0B4F6C"/>
+  </g>
+  <text x="210" y="212" text-anchor="middle" fill="#0B4F6C" font-family="'IBM Plex Sans', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="52" font-weight="700" letter-spacing="0.12em">VEKLOM</text>
+  <text x="210" y="242" text-anchor="middle" fill="#0B4F6C" font-family="'IBM Plex Sans', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="500" letter-spacing="0.10em">INTELLIGENCE. ENGINEERED. VERIFIED.</text>
+</svg>
