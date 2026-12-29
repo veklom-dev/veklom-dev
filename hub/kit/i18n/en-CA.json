@@ -45,6 +45,7 @@
   "downloads": {
     "title": "Public Download & Immediate Usage",
     "sub": "Download the source, install via CLI/SDK, or pull the verified release directly. Zero gated sign-up required for local evaluation.",
+    "directArtifactBody": "Clone the repository, download the verified main branch ZIP archive, or pull tagged releases.",
     "repoBtn": "GitHub Repository ↗",
     "zipBtn": "Download ZIP Archive ↓",
     "releaseBtn": "Releases ↗",
@@ -64,7 +65,7 @@
     "statusFree": "FREE ALLOWANCE ACTIVE",
     "status402": "QUOTA EXHAUSTED — HTTP 402 PAYMENT-REQUIRED",
     "statusUnlocked": "PAID ENTITLEMENT ACTIVE",
-    "runActionBtn": "Run Governed Action",
+    "runActionBtn": "Submit & Run Governed Action",
     "testImmunityBtn": "Test Attack Immunity ($0.00 · HTTP 423)",
     "testSwitchoverBtn": "Test Quota Switchover (10,001st Call → HTTP 402)",
     "refreshBtn": "Sync Meter",
@@ -79,6 +80,7 @@
     "cardModeLive": "LIVE MODE (Stripe Production)",
     "cardBtn": "Sign Up & Join (Card) →",
     "cardOpening": "Creating Stripe Checkout Session...",
+    "freeCtaBtn": "Use Free 10,000/mo Demo & Downloads ↑",
     "cardErrorPrefix": "Checkout unavailable:",
     "tiers": {
       "free": {
@@ -103,7 +105,7 @@
         "name": "Enterprise Sovereign",
         "price": "$2,500",
         "period": "USD / mo",
-        "desc": "Dedicated Quebec/Canada boundary · Law 25 / OSFI E-23 compliance packs · Air-gapped V-Diode"
+        "desc": "Dedicated Quebec/Canada boundary · Data Sovereignty Law 25 / OSFI E-23 compliance packs · Air-gapped V-Diode"
       }
     },
     "x402Title": "Option B · New to x402? Join in 60s (Base USDC)",
@@ -133,10 +135,11 @@
   },
   "footer": {
     "legalEntity": "© 2026 Veklom Inc. (CBCA #1846466-9 · Ontario, Canada). All rights reserved.",
+    "sovereignty": "Data Sovereignty · Law 25 & PIPEDA Compliance",
     "legal": "Legal & Policies",
     "safety": "Safety & Governance",
     "readiness": "Readiness Matrix",
-    "partnerships": "partnerships@veklom.com",
-    "security": "security@veklom.com"
+    "partnerships": "Email · partnerships@veklom.com",
+    "security": "Security Email · security@veklom.com"
   }
 }

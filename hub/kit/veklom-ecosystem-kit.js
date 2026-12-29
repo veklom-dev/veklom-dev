@@ -116,6 +116,7 @@ export const DICTIONARIES = {
     downloads: {
       title: "Public Download & Immediate Usage",
       sub: "Download the source, install via CLI/SDK, or pull the verified release directly. Zero gated sign-up required for local evaluation.",
+      directArtifactBody: "Clone the repository, download the verified main branch ZIP archive, or pull tagged releases.",
       repoBtn: "GitHub Repository ↗",
       zipBtn: "Download ZIP Archive ↓",
       releaseBtn: "Releases ↗",
@@ -135,7 +136,7 @@ export const DICTIONARIES = {
       statusFree: "FREE ALLOWANCE ACTIVE",
       status402: "QUOTA EXHAUSTED — HTTP 402 PAYMENT-REQUIRED",
       statusUnlocked: "PAID ENTITLEMENT ACTIVE",
-      runActionBtn: "Run Governed Action",
+      runActionBtn: "Submit & Run Governed Action",
       testImmunityBtn: "Test Attack Immunity ($0.00 · HTTP 423)",
       testSwitchoverBtn: "Test Quota Switchover (10,001st Call → HTTP 402)",
       refreshBtn: "Sync Meter",
@@ -150,12 +151,13 @@ export const DICTIONARIES = {
       cardModeLive: "LIVE MODE (Stripe Production)",
       cardBtn: "Sign Up & Join (Card) →",
       cardOpening: "Creating Stripe Checkout Session...",
+      freeCtaBtn: "Use Free 10,000/mo Demo & Downloads ↑",
       cardErrorPrefix: "Checkout unavailable:",
       tiers: {
         free: { name: "Sovereign Free", price: "$0", period: "/ mo", desc: "10,000 free governed actions/mo · Local CLI & Edge telemetry · Attack Immunity ($0.00)" },
         creator: { name: "Creator / Pro", price: "$29", period: "USD / mo", desc: "100,000 governed actions/mo · Signed Ed25519 receipts · Priority Edge POP routing" },
         team: { name: "Pro Team", price: "$49", period: "USD / mo (Auto-Cap)", desc: "Hard $49/mo bill-shock cap · Multi-seat workspaces · Shared D1 metering & SIEM export" },
-        enterprise: { name: "Enterprise Sovereign", price: "$2,500", period: "USD / mo", desc: "Dedicated Quebec/Canada boundary · Law 25 / OSFI E-23 compliance packs · Air-gapped V-Diode" },
+        enterprise: { name: "Enterprise Sovereign", price: "$2,500", period: "USD / mo", desc: "Dedicated Quebec/Canada boundary · Data Sovereignty Law 25 / OSFI E-23 compliance packs · Air-gapped V-Diode" },
       },
       x402Title: "Option B · New to x402? Join in 60s (Base USDC)",
       x402NetworkLabel: "Settlement Network",
@@ -184,11 +186,12 @@ export const DICTIONARIES = {
     },
     footer: {
       legalEntity: "© 2026 Veklom Inc. (CBCA #1846466-9 · Ontario, Canada). All rights reserved.",
+      sovereignty: "Data Sovereignty · Law 25 & PIPEDA Compliance",
       legal: "Legal & Policies",
       safety: "Safety & Governance",
       readiness: "Readiness Matrix",
-      partnerships: "partnerships@veklom.com",
-      security: "security@veklom.com",
+      partnerships: "Email · partnerships@veklom.com",
+      security: "Security Email · security@veklom.com",
     },
   },
   "fr-CA": {
@@ -231,7 +234,8 @@ export const DICTIONARIES = {
     },
     downloads: {
       title: "Téléchargement public et utilisation immédiate",
-      sub: "Téléchargez les sources, installez via CLI/SDK ou récupérez la version publiée directement. Aucune inscription requise pour l’évaluation locale.",
+      sub: "Téléchargez les sources, installez via CLI/SDK ou cliquez pour téléverser et valider localement. Aucune inscription requise pour l’évaluation locale.",
+      directArtifactBody: "Clonez le dépôt, téléchargez l’archive ZIP de la branche principale ou récupérez les versions publiées.",
       repoBtn: "Dépôt GitHub ↗",
       zipBtn: "Télécharger l’archive ZIP ↓",
       releaseBtn: "Versions publiées ↗",
@@ -251,7 +255,7 @@ export const DICTIONARIES = {
       statusFree: "ALLOCATION GRATUITE ACTIVE",
       status402: "QUOTA ATTEINT — HTTP 402 PAIEMENT REQUIS",
       statusUnlocked: "DROIT PAYANT ACTIF",
-      runActionBtn: "Exécuter une action gouvernée",
+      runActionBtn: "Téléverser et exécuter l’action",
       testImmunityBtn: "Tester l’immunité (0,00 $ · HTTP 423)",
       testSwitchoverBtn: "Tester le basculement (10 001e appel → HTTP 402)",
       refreshBtn: "Synchroniser le compteur",
@@ -266,12 +270,13 @@ export const DICTIONARIES = {
       cardModeLive: "MODE PRODUCTION (Stripe en direct)",
       cardBtn: "S’inscrire et adhérer (Carte) →",
       cardOpening: "Création de la session Stripe Checkout...",
+      freeCtaBtn: "Utiliser l’allocation gratuite (10 000/mois) ↑",
       cardErrorPrefix: "Paiement indisponible :",
       tiers: {
         free: { name: "Souverain Gratuit", price: "0 $", period: "/ mois", desc: "10 000 actions gouvernées gratuites/mois · CLI local et télémétrie Edge · Immunité (0,00 $)" },
         creator: { name: "Créateur / Pro", price: "29 $", period: "USD / mois", desc: "100 000 actions gouvernées/mois · Reçus signés Ed25519 · Routage Edge prioritaire" },
         team: { name: "Équipe Pro", price: "49 $", period: "USD / mois (Plafond auto.)", desc: "Plafond automatique 49 $/mois anti-surprise · Espaces d’équipe · Journal d’audit et export SIEM" },
-        enterprise: { name: "Entreprise Souveraine", price: "2 500 $", period: "USD / mois", desc: "Frontière Québec/Canada dédiée · Conformité Loi 25 / OSFI E-23 · Diode unidirectionnelle" },
+        enterprise: { name: "Entreprise Souveraine", price: "2 500 $", period: "USD / mois", desc: "Frontière Québec/Canada dédiée · Souveraineté des données (Loi 25 / BSIF E-23) · Diode unidirectionnelle" },
       },
       x402Title: "Option B · Nouveau sur x402 ? Adhérez en 60 s (USDC sur Base)",
       x402NetworkLabel: "Réseau de règlement",
@@ -300,11 +305,12 @@ export const DICTIONARIES = {
     },
     footer: {
       legalEntity: "© 2026 Veklom Inc. (LCSA #1846466-9 · Ontario, Canada). Tous droits réservés.",
+      sovereignty: "Souveraineté des données · Conformité Loi 25 et LPRPDE",
       legal: "Mentions légales et confidentialité",
       safety: "Sécurité et gouvernance",
       readiness: "Matrice de préparation",
-      partnerships: "partnerships@veklom.com",
-      security: "security@veklom.com",
+      partnerships: "Courriel · partnerships@veklom.com",
+      security: "Courriel sécurité · security@veklom.com",
     },
   },
 };
@@ -784,7 +790,7 @@ export function mountDownloadRail(containerOrSelector, config = {}) {
               el("div", { className: "vk-kicker" }, "DIRECT ARTIFACTS"),
               el("p", { style: "font-size:13px;color:var(--vk-ink-soft);" }, isPrivate
                 ? "Public edge endpoints and CLI/SDK artifacts are available via vgpu.veklom.com and veklom-dev releases."
-                : "Clone the repository, download the verified main branch ZIP archive, or pull tagged releases."),
+                : (d.directArtifactBody || "Clone the repository, download the verified main branch ZIP archive, or pull tagged releases.")),
             ]),
             el("div", { style: "display:flex;flex-wrap:wrap;gap:10px;" }, [
               !isPrivate ? el("a", { className: "vk-btn vk-btn-primary", href: zipUrl, target: "_blank", rel: "noopener" }, d.zipBtn) : null,
@@ -886,7 +892,7 @@ export function mountMeteringWidget(containerOrSelector, config = {}) {
     const res = await fetchJsonSafe(`${apiBase}/api/demo/execute`, {
       method: "POST",
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ meterKey, product, action: "attack_probe", attackSimulation: true, payload: "DROP TABLE audit_ledger; --" }),
+      body: JSON.stringify({ meterKey, product, action: "attack_probe", simulateAttack: true, payload: "DROP TABLE audit_ledger; --" }),
     });
     state.busy = false;
     state.lastStatus = res.status;
@@ -903,7 +909,7 @@ export function mountMeteringWidget(containerOrSelector, config = {}) {
     const adv = await fetchJsonSafe(`${apiBase}/api/meter/demo-advance`, {
       method: "POST",
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ meterKey, targetUsed: 10000 }),
+      body: JSON.stringify({ meterKey, freeUsed: 10000 }),
     });
     if (adv.ok && adv.data) applyMeterPayload(adv.data);
     // Execute 10,001st call to prove real HTTP 402 switchover
@@ -1010,7 +1016,23 @@ export function mountMonetizationRail(containerOrSelector, config = {}) {
     x402Status: "",
   };
 
+  function focusFreeSection() {
+    const target = document.getElementById("metering") || document.getElementById("downloads");
+    if (target) {
+      target.scrollIntoView({ behavior: "smooth", block: "start" });
+      const firstBtn = target.querySelector("button, a");
+      if (firstBtn && typeof firstBtn.focus === "function") {
+        firstBtn.focus({ preventScroll: true });
+      }
+    }
+  }
+
   async function startStripeCheckout() {
+    if (state.selectedTier === "free") {
+      focusFreeSection();
+      return;
+    }
+    const checkoutTier = state.selectedTier === "team" ? "pro" : state.selectedTier;
     state.stripeBusy = true;
     state.stripeStatus = DICTIONARIES[getLocale()].monetization.cardOpening;
     render();
@@ -1018,7 +1040,7 @@ export function mountMonetizationRail(containerOrSelector, config = {}) {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({
-        tier: state.selectedTier,
+        tier: checkoutTier,
         meterKey,
         product,
         successUrl: window.location.href.split("#")[0],
@@ -1071,7 +1093,8 @@ export function mountMonetizationRail(containerOrSelector, config = {}) {
   }
 
   async function verifyX402() {
-    if (!state.txHash.trim()) {
+    const rawProof = state.txHash.trim();
+    if (!rawProof) {
       state.x402Status = "Enter a Base transaction hash (0x...) or X-PAYMENT receipt first.";
       render();
       return;
@@ -1079,16 +1102,14 @@ export function mountMonetizationRail(containerOrSelector, config = {}) {
     state.x402Busy = true;
     state.x402Status = DICTIONARIES[getLocale()].monetization.verifying;
     render();
+    const isTxHash = /^0x[0-9a-fA-F]{1,128}$/.test(rawProof);
+    const bodyPayload = isTxHash
+      ? { meterKey, network: state.network, txHash: rawProof, product }
+      : { meterKey, network: state.network, paymentHeader: rawProof, product };
     const res = await fetchJsonSafe(`${apiBase}/api/x402/verify`, {
       method: "POST",
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({
-        meterKey,
-        network: state.network,
-        txHash: state.txHash.trim(),
-        paymentReceipt: state.txHash.trim(),
-        product,
-      }),
+      body: JSON.stringify(bodyPayload),
     });
     state.x402Busy = false;
     state.x402Status = `HTTP ${res.status}\n${JSON.stringify(res.data, null, 2)}`;
@@ -1140,7 +1161,12 @@ export function mountMonetizationRail(containerOrSelector, config = {}) {
             ]),
             el("div", { className: "vk-tier-list" }, tierCards),
             el("div", { style: "display:flex;gap:10px;flex-wrap:wrap;align-items:center;" }, [
-              el("button", { type: "button", className: "vk-btn vk-btn-primary", disabled: state.stripeBusy ? "disabled" : null, onClick: startStripeCheckout }, d.cardBtn),
+              el("button", {
+                type: "button",
+                className: "vk-btn vk-btn-primary",
+                disabled: state.stripeBusy ? "disabled" : null,
+                onClick: state.selectedTier === "free" ? focusFreeSection : startStripeCheckout,
+              }, state.selectedTier === "free" ? d.freeCtaBtn : d.cardBtn),
             ]),
             state.stripeStatus ? el("pre", { className: "vk-console", style: "margin-top:12px;" }, state.stripeStatus) : null,
           ]),
@@ -1231,7 +1257,10 @@ export function mountEcosystemFooter(containerOrSelector) {
     container.append(
       el("footer", { className: "vk-footer" }, [
         el("div", { className: "vk-container vk-footer-inner" }, [
-          el("div", {}, d.legalEntity),
+          el("div", {}, [
+            el("div", {}, d.legalEntity),
+            el("div", { style: "font-size:11.5px;color:var(--vk-muted);margin-top:4px;" }, d.sovereignty),
+          ]),
           el("div", { className: "vk-footer-links" }, [
             el("a", { href: "https://legal.veklom.com/" }, d.legal),
             el("a", { href: "https://safety.veklom.com/" }, d.safety),

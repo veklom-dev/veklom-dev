@@ -43,8 +43,8 @@ const HUB_COPY: Record<VeklomLocale, Record<string, string>> = {
     ctaJoin: "S’inscrire et adhérer (Carte / x402)",
     demoKicker: "DÉMO DE VÉRIFICATION EDGE EN DIRECT",
     demoSub: "Entropie de Shannon O(1) réelle · Test χ² · RPC Base Sepolia",
-    payloadLabel: "Charge utile à vérifier sur Cloudflare Edge (vgpu.veklom.com)",
-    btnOffload: "Exécuter entropie Edge + SHA-256",
+    payloadLabel: "Charge utile à téléverser et vérifier sur Cloudflare Edge (vgpu.veklom.com)",
+    btnOffload: "Téléverser et exécuter entropie Edge + SHA-256",
     btnChain: "Vérifier les contrats Base Sepolia",
     btnGuard: "Tester le blocage FP4 (HTTP 422)",
     outputLabel: "Sortie Edge en direct",
@@ -206,11 +206,15 @@ function renderMatrix() {
   tbody.innerHTML = "";
   for (const r of rows) {
     const tr = document.createElement("tr");
-    const statusBadgeClass = r.structuralStatus.includes("BUILT") || r.structuralStatus.includes("VERIFIED")
-      ? "vk-badge-verified"
-      : r.structuralStatus.includes("PRIVATE") || r.structuralStatus.includes("LOCAL")
-        ? "vk-badge-warn"
-        : "vk-badge-cyan";
+    const statusBadgeClass =
+      r.structuralStatus.includes("_LIVE") ||
+      r.structuralStatus.startsWith("LIVE_") ||
+      r.structuralStatus.includes("BUILT") ||
+      r.structuralStatus.includes("VERIFIED")
+        ? "vk-badge-verified"
+        : r.structuralStatus.includes("PRIVATE") || r.structuralStatus.includes("LOCAL")
+          ? "vk-badge-warn"
+          : "vk-badge-cyan";
     const urlCell = r.targetUrl.startsWith("http")
       ? `<a class="vk-mono" href="${r.targetUrl}" target="_blank" rel="noopener">${r.targetUrl}</a>`
       : `<span class="vk-mono" style="color:var(--vk-muted);">${r.targetUrl}</span>`;

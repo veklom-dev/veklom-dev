@@ -44,7 +44,8 @@
   },
   "downloads": {
     "title": "Téléchargement public et utilisation immédiate",
-    "sub": "Téléchargez les sources, installez via CLI/SDK ou récupérez la version publiée directement. Aucune inscription requise pour l’évaluation locale.",
+    "sub": "Téléchargez les sources, installez via CLI/SDK ou cliquez pour téléverser et valider localement. Aucune inscription requise pour l’évaluation locale.",
+    "directArtifactBody": "Clonez le dépôt, téléchargez l’archive ZIP de la branche principale ou récupérez les versions publiées.",
     "repoBtn": "Dépôt GitHub ↗",
     "zipBtn": "Télécharger l’archive ZIP ↓",
     "releaseBtn": "Versions publiées ↗",
@@ -64,7 +65,7 @@
     "statusFree": "ALLOCATION GRATUITE ACTIVE",
     "status402": "QUOTA ATTEINT — HTTP 402 PAIEMENT REQUIS",
     "statusUnlocked": "DROIT PAYANT ACTIF",
-    "runActionBtn": "Exécuter une action gouvernée",
+    "runActionBtn": "Téléverser et exécuter l’action",
     "testImmunityBtn": "Tester l’immunité (0,00 $ · HTTP 423)",
     "testSwitchoverBtn": "Tester le basculement (10 001e appel → HTTP 402)",
     "refreshBtn": "Synchroniser le compteur",
@@ -79,6 +80,7 @@
     "cardModeLive": "MODE PRODUCTION (Stripe en direct)",
     "cardBtn": "S’inscrire et adhérer (Carte) →",
     "cardOpening": "Création de la session Stripe Checkout...",
+    "freeCtaBtn": "Utiliser l’allocation gratuite (10 000/mois) ↑",
     "cardErrorPrefix": "Paiement indisponible :",
     "tiers": {
       "free": {
@@ -103,7 +105,7 @@
         "name": "Entreprise Souveraine",
         "price": "2 500 $",
         "period": "USD / mois",
-        "desc": "Frontière Québec/Canada dédiée · Conformité Loi 25 / OSFI E-23 · Diode unidirectionnelle"
+        "desc": "Frontière Québec/Canada dédiée · Souveraineté des données (Loi 25 / BSIF E-23) · Diode unidirectionnelle"
       }
     },
     "x402Title": "Option B · Nouveau sur x402 ? Adhérez en 60 s (USDC sur Base)",
@@ -133,10 +135,11 @@
   },
   "footer": {
     "legalEntity": "© 2026 Veklom Inc. (LCSA #1846466-9 · Ontario, Canada). Tous droits réservés.",
+    "sovereignty": "Souveraineté des données · Conformité Loi 25 et LPRPDE",
     "legal": "Mentions légales et confidentialité",
     "safety": "Sécurité et gouvernance",
     "readiness": "Matrice de préparation",
-    "partnerships": "partnerships@veklom.com",
-    "security": "security@veklom.com"
+    "partnerships": "Courriel · partnerships@veklom.com",
+    "security": "Courriel sécurité · security@veklom.com"
   }
 }
